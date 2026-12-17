@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gestion et optimisation de l’occupation des lits hospitaliers
 
 Application de bureau de simulation en Python 3, PyQt6, MySQL et Matplotlib,
@@ -83,3 +84,6 @@ Un assistant IA a été utilisé pour structurer l’architecture MVC, générer
 éléments de modèle et d’interface, et proposer des tests. L’étudiant doit vérifier
 les requêtes MySQL, exécuter les tests et être capable d’expliquer et de modifier
 les règles métier.
+=======
+# Gestion-de-lit
+>>>>>>> 451b2a8121fdd6b3734b822a31962c6274ab9915
